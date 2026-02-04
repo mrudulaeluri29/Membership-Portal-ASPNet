@@ -1,12 +1,14 @@
 # Membership Portal (ASP.NET)
 
-A role-based ASP.NET web application that implements secure user authentication, authorization, and staff-managed workflows using a custom hashing library.
-This project focuses on backend web development fundamentals, security-conscious design, and clean separation of concerns in a multi-project .NET solution.
+A role-based ASP.NET web application that implements secure user authentication, authorization, and staff-managed workflows using a custom hashing library. 
+The project emphasizes backend development fundamentals, security-aware design, and clear separation of concerns within a multi-project .NET solution.
 
 ## Project Summary
 
 The Membership Portal is a role-based web application designed to manage user authentication and access control in a secure and structured way.
+
 The system supports two user roles: Members and Staff. Members can register and authenticate to access member-specific functionality, while Staff users are granted elevated privileges to manage accounts and access protected administrative pages.
+
 The application enforces authentication and authorization at the server level, ensuring that users can only access resources permitted by their assigned role. All user credentials are handled securely and are never stored in plain text. Password processing is delegated to a dedicated hashing library, keeping security logic separate from the web application and reducing the risk of accidental exposure.
 
 ## Core Functionality
@@ -74,4 +76,4 @@ By isolating hashing logic inside a separate library, the application maintains 
 
 **Mrudula Eluri**
 
-This project was developed as part of academic coursework and refined to reflect professional software engineering practices.
+This project was developed as part of academic coursework and later refined to reflect professional software engineering practices and standards.
