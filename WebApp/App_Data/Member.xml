@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Members>
+  <Member>
+    <!-- Login username (case-insensitive) -->
+    <Username>tpotla</Username>
+    <PasswordHash>185f8db32271fe25f561a6fc938b2e264306ec304eda518007d1764826381969</PasswordHash>
+    <!-- Extra fields are optional; you can change or remove them -->
+    <FullName>Sample Member One</FullName>
+    <Email>member1@example.com</Email>
+  </Member>
+  <Member>
+    <Username>Eluri</Username>
+    <PasswordHash>78ae647dc5544d227130a0682a51e30bc7777fbb6d8a8f17007463a3ecd1d524</PasswordHash>
+    <Email>Eluri1@asu.edu</Email>
+    <CreatedAt>2025-12-01T22:01:09</CreatedAt>
+  </Member>
+</Members>

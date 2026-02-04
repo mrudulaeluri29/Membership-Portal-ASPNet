@@ -1,0 +1,6 @@
+﻿<%@ ServiceHost 
+    Language="C#" 
+    Debug="true"
+    Service="Assignment5_MrudulaEluri.MrudulaService" 
+    CodeBehind="MrudulaService.svc.cs"
+%>
